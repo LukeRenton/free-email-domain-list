@@ -1,4 +1,6 @@
-whitelist = {
+from typing import Set
+
+whitelist: Set[str] = {
     "0-mail.com",
     "027168.com",
     "0815.su",
